@@ -1,7 +1,7 @@
 GEM
   remote: https://mirrors.tuna.tsinghua.edu.cn/rubygems/
   specs:
-    addressable (2.9.0)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     base64 (0.2.0)
     bigdecimal (3.1.7)
@@ -70,7 +70,7 @@ GEM
     mercenary (0.4.0)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rack (3.1.24)
     rack-proxy (0.7.7)
       rack
